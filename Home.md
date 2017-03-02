@@ -2,7 +2,7 @@
 
 > A simple theme for Hexo
 
-![four screen](four.png)
+![four screen](https://github.com/dust8/hexo-theme-four/blob/master/four.png)
 
 ## Feature
 - highlight
@@ -24,6 +24,3 @@ modify site **_config.yml**.
     # not use default highlight
     highlight:
       enable: false
-
-## Document
-[wiki](https://github.com/dust8/hexo-theme-four/wiki)
